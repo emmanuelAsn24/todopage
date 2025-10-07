@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Todo App - Gérez vos tâches avec style</title>
+    <meta name="description" content="Une application Todo List moderne et élégante avec des animations fluides, un design glassmorphism et une persistance des données">
+    <meta name="author" content="Lovable">
+    
+    <meta property="og:title" content="Animated Todo App">
+    <meta property="og:description" content="Gérez vos tâches quotidiennes avec style grâce à cette application Todo List moderne">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@lovable_dev">
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="app-wrapper">
+            <!-- Header -->
+            <div class="header">
+                <div class="icon-bounce">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h1 class="title">Animated Todo</h1>
+                <p class="subtitle">Gérez vos tâches avec style</p>
+            </div>
+
+            <!-- Main Card -->
+            <div class="main-card">
+                <!-- Input Form -->
+                <form id="todo-form" class="todo-input-container">
+                    <input 
+                        type="text" 
+                        id="todo-input" 
+                        class="todo-input" 
+                        placeholder="Ajouter une nouvelle tâche..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="add-button">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </form>
+
+                <!-- Filters -->
+                <div id="filters" class="filters-container">
+                    <button class="filter-btn active" data-filter="all">
+                        Toutes <span class="count" id="count-all">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="active">
+                        En cours <span class="count" id="count-active">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        Terminées <span class="count" id="count-completed">0</span>
+                    </button>
+                </div>
+
+                <!-- Todo List -->
+                <div id="todo-list" class="todo-list">
+                    <!-- Todos will be inserted here -->
+                </div>
+
+                <!-- Empty State -->
+                <div id="empty-state" class="empty-state">
+                    <p class="empty-message" id="empty-message">Aucune tâche pour le moment</p>
+                    <p class="empty-hint">Commencez par ajouter une tâche!</p>
+                </div>
+
+                <!-- Stats Footer -->
+                <div id="stats-footer" class="stats-footer">
+                    <p id="stats-text"></p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>Made with ❤️ using Lovable</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-message"></span>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
